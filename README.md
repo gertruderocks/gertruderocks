@@ -1,6 +1,10 @@
-## Hi, I'm Meghan.
+## Hi, I’m Meghan.
 
-I'm a technical communicator building projects in AI evaluation, multilingual NLP, and language technology.
+I’m a program manager and technical editor interested in multilingual content, workflow automation, and AI evaluation.
+
+**Selected work:** I designed, built, and maintain the [Finnish Lutheran Church of Seattle’s bilingual website](https://finnishlutheranchurch.org/en/). It’s built with Astro and deploys automatically through Netlify.
+
+**Research notes:** My [Multilingual Evaluation Lab](https://github.com/gertruderocks/multilingual-evaluation-lab) documents my exploration of Finnish retrieval and multilingual AI evaluation.
 
 ## Currently exploring
 
