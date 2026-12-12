@@ -1,17 +1,15 @@
 ## Hi, I’m Meghan.
 
-I’m a program manager and technical editor interested in multilingual content, workflow automation, and AI evaluation.
+I’m a program manager and technical editor. I build reproducible tests for multilingual search and AI evaluation, and I write up what changed, which cases failed, and how a teammate can check the result.
 
-**Selected work:** I designed, built, and maintain the [Finnish Lutheran Church of Seattle’s bilingual website](https://finnishlutheranchurch.org/en/). It’s built with Astro and deploys automatically through Netlify.
+## Selected work
 
-**Research notes:** My [Multilingual Evaluation Lab](https://github.com/gertruderocks/multilingual-evaluation-lab) documents my exploration of Finnish retrieval and multilingual AI evaluation.
+- **Multilingual search and AI evaluation.** Eight published studies cover Finnish and Estonian search and compare how two tokenizers split words in both languages. Each study includes the inputs, code, saved results, and replay instructions. [Multilingual NLP mini-experiments](https://github.com/gertruderocks/multilingual-nlp-mini-experiments)
+- **Evaluation design.** I document how I choose test cases, score results, and decide what the evidence supports. [Multilingual Evaluation Lab](https://github.com/gertruderocks/multilingual-evaluation-lab)
+- **Bilingual web publishing.** I designed, built, and maintain an English and Finnish website with Astro and automated Netlify deployments. [Finnish Lutheran Church of Seattle](https://finnishlutheranchurch.org/en/)
 
-## Currently exploring
+## What I’m exploring next
 
-- AI evaluation and reproducible evaluation workflows
-- Multilingual NLP and language technology
-- Retrieval and cross-lingual evaluation
-- 🐍 Python and structured artifacts
-- Technical documentation and developer workflows
+I plan to test how English- or Russian-influenced wording affects search queries written in Estonian. I’d also like to test whether queries written in Russian can find relevant Estonian or Finnish documents. [Study plans](https://github.com/gertruderocks/multilingual-evaluation-lab#future-investigations)
 
-> Kleine commits. Grote toekomst. 🇳🇱    
+> Kleine commits. Grote toekomst. 🇳🇱
